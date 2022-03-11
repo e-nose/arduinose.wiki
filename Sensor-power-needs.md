@@ -1,0 +1,1 @@
+5V, 0.857A -> 4,2 watts for all 8.
