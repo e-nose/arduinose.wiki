@@ -1,5 +1,5 @@
 Welcome to the arduinose wiki!
 Here you will find.. 
 
-##.. Meeting notes:
-* [[Check in w Uli 22 _03_10]]
+## Meeting notes
+* [Uli 03.10](https://github.com/e-nose/arduinose/wiki/Uli-03.10)
