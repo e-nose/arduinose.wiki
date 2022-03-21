@@ -3,3 +3,6 @@ Here you will find..
 
 ## Meeting notes
 * [Uli 03.10](https://github.com/e-nose/arduinose/wiki/Uli-03.10)
+
+## Tech specs
+* [Sensor power needs](https://github.com/e-nose/arduinose/wiki/Sensor-power-needs)
